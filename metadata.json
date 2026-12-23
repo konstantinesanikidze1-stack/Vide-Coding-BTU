@@ -1,0 +1,6 @@
+{
+  "name": "SplitGeo",
+  "description": "გაყავი ხარჯები უხერხულობის გარეშე — სტუდენტური სტარტაპის ლენდინგ გვერდი და 7-დონიანი ინტერაქტიული თამაში.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
